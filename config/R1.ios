@@ -1,0 +1,38 @@
+enable
+configure terminal
+hostname R1
+ipv6 unicast-routing
+ip access-list extended VISITANTE-V4
+ deny ip any 192.168.10.0 0.0.0.255
+ permit ip any any
+ exit
+ipv6 access-list VISITANTE-V6
+ deny ipv6 any 2001:DB8:10:10::/64
+ permit ipv6 any any
+ exit
+ip dhcp excluded-address 192.168.10.1 192.168.10.49
+ip dhcp pool VLAN10
+ network 192.168.10.0 255.255.255.0
+ default-router 192.168.10.1
+ exit
+ip dhcp excluded-address 192.168.20.1 192.168.20.49
+ip dhcp pool VLAN20
+ network 192.168.20.0 255.255.255.0
+ default-router 192.168.20.1
+ exit
+interface GigabitEthernet0/0
+ no shutdown
+ exit
+interface GigabitEthernet0/0.10
+ encapsulation dot1Q 10
+ ip address 192.168.10.1 255.255.255.0
+ ipv6 address 2001:DB8:10:10::1/64
+ exit
+interface GigabitEthernet0/0.20
+ encapsulation dot1Q 20
+ ip address 192.168.20.1 255.255.255.0
+ ipv6 address 2001:DB8:10:20::1/64
+ ip access-group VISITANTE-V4 in
+ ipv6 traffic-filter VISITANTE-V6 in
+ exit
+end
