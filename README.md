@@ -1,5 +1,13 @@
 # Rede residencial com Wi-Fi de visitantes
 
+**Resultado observado no modelo do laboratório no Streamlit**
+
+Com o visitante na origem, alterne IPv4 e IPv6. O acesso ao computador permanece bloqueado pela ACL. Desconectar o AP muda a resposta para “Sem caminho”. Essa comparação separa uma política de acesso de uma falha física.
+
+![Painel de teste do modelo de rede](Casa.png)
+
+A captura registra a execução local do modelo. Montagem e validação no Cisco Packet Tracer pendentes. Nenhum arquivo .pkt foi gerado.
+
 [Decisões do projeto](DECISOES.md) · [Roteiro de testes e evidências](TESTES.md)
 
 ## Demonstração no Streamlit
