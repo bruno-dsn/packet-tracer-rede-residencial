@@ -8,24 +8,24 @@
  viewBox="0.00 0.00 425.44 353.44" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18.72 334.72)">
 <title>casa</title>
-<polygon fill="#101923" stroke="transparent" points="-18.72,18.72 -18.72,-334.72 406.72,-334.72 406.72,18.72 -18.72,18.72"/>
+<polygon fill="#101929" stroke="transparent" points="-18.72,18.72 -18.72,-334.72 406.72,-334.72 406.72,18.72 -18.72,18.72"/>
 <!-- R1
 2911 -->
 <g id="node1" class="node">
 <title>R1
 2911</title>
-<path fill="#172b38" stroke="#50dfbc" d="M194,-316C194,-316 152,-316 152,-316 146,-316 140,-310 140,-304 140,-304 140,-282 140,-282 140,-276 146,-270 152,-270 152,-270 194,-270 194,-270 200,-270 206,-276 206,-282 206,-282 206,-304 206,-304 206,-310 200,-316 194,-316"/>
-<text text-anchor="middle" x="173" y="-296.6" font-family="DejaVu Sans" font-size="13.00" fill="#e6f4fa">R1</text>
-<text text-anchor="middle" x="173" y="-282.6" font-family="DejaVu Sans" font-size="13.00" fill="#e6f4fa">2911</text>
+<path fill="#182d50" stroke="#77acff" d="M194,-316C194,-316 152,-316 152,-316 146,-316 140,-310 140,-304 140,-304 140,-282 140,-282 140,-276 146,-270 152,-270 152,-270 194,-270 194,-270 200,-270 206,-276 206,-282 206,-282 206,-304 206,-304 206,-310 200,-316 194,-316"/>
+<text text-anchor="middle" x="173" y="-296.6" font-family="DejaVu Sans" font-size="13.00" fill="#f1f6ff">R1</text>
+<text text-anchor="middle" x="173" y="-282.6" font-family="DejaVu Sans" font-size="13.00" fill="#f1f6ff">2911</text>
 </g>
 <!-- SW1
 2960 -->
 <g id="node2" class="node">
 <title>SW1
 2960</title>
-<path fill="#172b38" stroke="#50dfbc" d="M194,-212C194,-212 152,-212 152,-212 146,-212 140,-206 140,-200 140,-200 140,-178 140,-178 140,-172 146,-166 152,-166 152,-166 194,-166 194,-166 200,-166 206,-172 206,-178 206,-178 206,-200 206,-200 206,-206 200,-212 194,-212"/>
-<text text-anchor="middle" x="173" y="-192.6" font-family="DejaVu Sans" font-size="13.00" fill="#e6f4fa">SW1</text>
-<text text-anchor="middle" x="173" y="-178.6" font-family="DejaVu Sans" font-size="13.00" fill="#e6f4fa">2960</text>
+<path fill="#182d50" stroke="#77acff" d="M194,-212C194,-212 152,-212 152,-212 146,-212 140,-206 140,-200 140,-200 140,-178 140,-178 140,-172 146,-166 152,-166 152,-166 194,-166 194,-166 200,-166 206,-172 206,-178 206,-178 206,-200 206,-200 206,-206 200,-212 194,-212"/>
+<text text-anchor="middle" x="173" y="-192.6" font-family="DejaVu Sans" font-size="13.00" fill="#f1f6ff">SW1</text>
+<text text-anchor="middle" x="173" y="-178.6" font-family="DejaVu Sans" font-size="13.00" fill="#f1f6ff">2960</text>
 </g>
 <!-- R1
 2911&#45;&#45;SW1
@@ -34,63 +34,63 @@
 <title>R1
 2911&#45;&#45;SW1
 2960</title>
-<path fill="none" stroke="#83aabb" d="M173,-269.87C173,-252.76 173,-229.19 173,-212.09"/>
-<text text-anchor="middle" x="204.5" y="-244" font-family="DejaVu Sans" font-size="10.00" fill="#cee2ec"> G0/0 ↔ G0/1</text>
-<text text-anchor="middle" x="204.5" y="-233" font-family="DejaVu Sans" font-size="10.00" fill="#cee2ec"> trunk 10,20 </text>
+<path fill="none" stroke="#97b1e1" d="M173,-269.87C173,-252.76 173,-229.19 173,-212.09"/>
+<text text-anchor="middle" x="204.5" y="-244" font-family="DejaVu Sans" font-size="10.00" fill="#dae8ff"> G0/0 ↔ G0/1</text>
+<text text-anchor="middle" x="204.5" y="-233" font-family="DejaVu Sans" font-size="10.00" fill="#dae8ff"> trunk 10,20 </text>
 </g>
 <!-- PC&#45;Casa -->
 <g id="node3" class="node">
 <title>PC&#45;Casa</title>
-<path fill="#172b38" stroke="#50dfbc" d="M74,-119C74,-119 12,-119 12,-119 6,-119 0,-113 0,-107 0,-107 0,-95 0,-95 0,-89 6,-83 12,-83 12,-83 74,-83 74,-83 80,-83 86,-89 86,-95 86,-95 86,-107 86,-107 86,-113 80,-119 74,-119"/>
-<text text-anchor="middle" x="43" y="-97.6" font-family="DejaVu Sans" font-size="13.00" fill="#e6f4fa">PC&#45;Casa</text>
+<path fill="#182d50" stroke="#77acff" d="M74,-119C74,-119 12,-119 12,-119 6,-119 0,-113 0,-107 0,-107 0,-95 0,-95 0,-89 6,-83 12,-83 12,-83 74,-83 74,-83 80,-83 86,-89 86,-95 86,-95 86,-107 86,-107 86,-113 80,-119 74,-119"/>
+<text text-anchor="middle" x="43" y="-97.6" font-family="DejaVu Sans" font-size="13.00" fill="#f1f6ff">PC&#45;Casa</text>
 </g>
 <!-- SW1
 2960&#45;&#45;PC&#45;Casa -->
 <g id="edge2" class="edge">
 <title>SW1
 2960&#45;&#45;PC&#45;Casa</title>
-<path fill="none" stroke="#83aabb" d="M139.93,-176.97C122.35,-170.19 100.94,-160.42 84,-148 73.13,-140.03 63.03,-128.76 55.57,-119.37"/>
-<text text-anchor="middle" x="125.5" y="-140" font-family="DejaVu Sans" font-size="10.00" fill="#cee2ec"> Fa0/1 · VLAN 10 </text>
+<path fill="none" stroke="#97b1e1" d="M139.93,-176.97C122.35,-170.19 100.94,-160.42 84,-148 73.13,-140.03 63.03,-128.76 55.57,-119.37"/>
+<text text-anchor="middle" x="125.5" y="-140" font-family="DejaVu Sans" font-size="10.00" fill="#dae8ff"> Fa0/1 · VLAN 10 </text>
 </g>
 <!-- Servidor&#45;Casa -->
 <g id="node4" class="node">
 <title>Servidor&#45;Casa</title>
-<path fill="#172b38" stroke="#50dfbc" d="M222.5,-119C222.5,-119 123.5,-119 123.5,-119 117.5,-119 111.5,-113 111.5,-107 111.5,-107 111.5,-95 111.5,-95 111.5,-89 117.5,-83 123.5,-83 123.5,-83 222.5,-83 222.5,-83 228.5,-83 234.5,-89 234.5,-95 234.5,-95 234.5,-107 234.5,-107 234.5,-113 228.5,-119 222.5,-119"/>
-<text text-anchor="middle" x="173" y="-97.6" font-family="DejaVu Sans" font-size="13.00" fill="#e6f4fa">Servidor&#45;Casa</text>
+<path fill="#182d50" stroke="#77acff" d="M222.5,-119C222.5,-119 123.5,-119 123.5,-119 117.5,-119 111.5,-113 111.5,-107 111.5,-107 111.5,-95 111.5,-95 111.5,-89 117.5,-83 123.5,-83 123.5,-83 222.5,-83 222.5,-83 228.5,-83 234.5,-89 234.5,-95 234.5,-95 234.5,-107 234.5,-107 234.5,-113 228.5,-119 222.5,-119"/>
+<text text-anchor="middle" x="173" y="-97.6" font-family="DejaVu Sans" font-size="13.00" fill="#f1f6ff">Servidor&#45;Casa</text>
 </g>
 <!-- SW1
 2960&#45;&#45;Servidor&#45;Casa -->
 <g id="edge3" class="edge">
 <title>SW1
 2960&#45;&#45;Servidor&#45;Casa</title>
-<path fill="none" stroke="#83aabb" d="M173,-165.85C173,-151.32 173,-132.6 173,-119.19"/>
-<text text-anchor="middle" x="214.5" y="-140" font-family="DejaVu Sans" font-size="10.00" fill="#cee2ec"> Fa0/2 · VLAN 10 </text>
+<path fill="none" stroke="#97b1e1" d="M173,-165.85C173,-151.32 173,-132.6 173,-119.19"/>
+<text text-anchor="middle" x="214.5" y="-140" font-family="DejaVu Sans" font-size="10.00" fill="#dae8ff"> Fa0/2 · VLAN 10 </text>
 </g>
 <!-- AP&#45;Visitantes -->
 <g id="node5" class="node">
 <title>AP&#45;Visitantes</title>
-<path fill="#172b38" stroke="#50dfbc" d="M364.5,-119C364.5,-119 271.5,-119 271.5,-119 265.5,-119 259.5,-113 259.5,-107 259.5,-107 259.5,-95 259.5,-95 259.5,-89 265.5,-83 271.5,-83 271.5,-83 364.5,-83 364.5,-83 370.5,-83 376.5,-89 376.5,-95 376.5,-95 376.5,-107 376.5,-107 376.5,-113 370.5,-119 364.5,-119"/>
-<text text-anchor="middle" x="318" y="-97.6" font-family="DejaVu Sans" font-size="13.00" fill="#e6f4fa">AP&#45;Visitantes</text>
+<path fill="#182d50" stroke="#77acff" d="M364.5,-119C364.5,-119 271.5,-119 271.5,-119 265.5,-119 259.5,-113 259.5,-107 259.5,-107 259.5,-95 259.5,-95 259.5,-89 265.5,-83 271.5,-83 271.5,-83 364.5,-83 364.5,-83 370.5,-83 376.5,-89 376.5,-95 376.5,-95 376.5,-107 376.5,-107 376.5,-113 370.5,-119 364.5,-119"/>
+<text text-anchor="middle" x="318" y="-97.6" font-family="DejaVu Sans" font-size="13.00" fill="#f1f6ff">AP&#45;Visitantes</text>
 </g>
 <!-- SW1
 2960&#45;&#45;AP&#45;Visitantes -->
 <g id="edge4" class="edge">
 <title>SW1
 2960&#45;&#45;AP&#45;Visitantes</title>
-<path fill="none" stroke="#83aabb" d="M206.19,-175.55C223.4,-168.49 244.44,-158.89 262,-148 275.47,-139.65 289.25,-128.37 299.77,-119.08"/>
-<text text-anchor="middle" x="317.5" y="-140" font-family="DejaVu Sans" font-size="10.00" fill="#cee2ec"> Fa0/3 · VLAN 20 </text>
+<path fill="none" stroke="#97b1e1" d="M206.19,-175.55C223.4,-168.49 244.44,-158.89 262,-148 275.47,-139.65 289.25,-128.37 299.77,-119.08"/>
+<text text-anchor="middle" x="317.5" y="-140" font-family="DejaVu Sans" font-size="10.00" fill="#dae8ff"> Fa0/3 · VLAN 20 </text>
 </g>
 <!-- Laptop&#45;Visitante -->
 <g id="node6" class="node">
 <title>Laptop&#45;Visitante</title>
-<path fill="#172b38" stroke="#50dfbc" d="M376,-36C376,-36 260,-36 260,-36 254,-36 248,-30 248,-24 248,-24 248,-12 248,-12 248,-6 254,0 260,0 260,0 376,0 376,0 382,0 388,-6 388,-12 388,-12 388,-24 388,-24 388,-30 382,-36 376,-36"/>
-<text text-anchor="middle" x="318" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#e6f4fa">Laptop&#45;Visitante</text>
+<path fill="#182d50" stroke="#77acff" d="M376,-36C376,-36 260,-36 260,-36 254,-36 248,-30 248,-24 248,-24 248,-12 248,-12 248,-6 254,0 260,0 260,0 376,0 376,0 382,0 388,-6 388,-12 388,-12 388,-24 388,-24 388,-30 382,-36 376,-36"/>
+<text text-anchor="middle" x="318" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#f1f6ff">Laptop&#45;Visitante</text>
 </g>
 <!-- AP&#45;Visitantes&#45;&#45;Laptop&#45;Visitante -->
 <g id="edge5" class="edge">
 <title>AP&#45;Visitantes&#45;&#45;Laptop&#45;Visitante</title>
-<path fill="none" stroke="#83aabb" stroke-dasharray="5,2" d="M318,-82.82C318,-69.08 318,-49.89 318,-36.15"/>
-<text text-anchor="middle" x="333.5" y="-57" font-family="DejaVu Sans" font-size="10.00" fill="#cee2ec"> Wi&#45;Fi </text>
+<path fill="none" stroke="#97b1e1" stroke-dasharray="5,2" d="M318,-82.82C318,-69.08 318,-49.89 318,-36.15"/>
+<text text-anchor="middle" x="333.5" y="-57" font-family="DejaVu Sans" font-size="10.00" fill="#dae8ff"> Wi&#45;Fi </text>
 </g>
 </g>
 </svg>
